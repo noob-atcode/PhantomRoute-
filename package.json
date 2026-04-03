@@ -1,0 +1,19 @@
+{
+  "name": "dead-api-manager",
+  "version": "1.0.0",
+  "description": "Dead API Detection & Deprecation Manager - Node.js Services",
+  "private": true,
+  "scripts": {
+    "gateway:dev": "cd api-gateway && npm run dev",
+    "gateway:start": "cd api-gateway && npm start",
+    "tracker:dev": "cd traffic-tracker && npm run dev",
+    "tracker:start": "cd traffic-tracker && npm start",
+    "install:all": "cd api-gateway && npm install && cd ../traffic-tracker && npm install",
+    "test": "cd api-gateway && npm test && cd ../traffic-tracker && npm test",
+    "lint": "cd api-gateway && npm run lint && cd ../traffic-tracker && npm run lint",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["api", "deprecation", "zombie-api", "microservices"],
+  "license": "ISC"
+}
